@@ -124,7 +124,7 @@ ObjectInputStream untuk membaca kembali objek yang telah disimpan.
 
 Penyimpanan dilakukan pada file data/rental.ser.
 
-🖥️ JavaFX dan GUI Interaktif
+ JavaFX dan GUI Interaktif
 
 Aplikasi menggunakan JavaFX untuk membangun antarmuka desktop.
 
@@ -190,7 +190,7 @@ Memastikan satuan sewa dipilih.
 
 Mencegah penggunaan ID rental yang sama.
 
-🏗️ Arsitektur MVC (Model-View-Controller)
+  Arsitektur MVC (Model-View-Controller)
 
 Project menggunakan pola arsitektur MVC untuk memisahkan tanggung jawab setiap bagian aplikasi.
 
